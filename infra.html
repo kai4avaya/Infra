@@ -124,6 +124,9 @@
         return (
           <div className="min-h-screen bg-black text-green-400 font-mono text-sm">
             <div className="max-w-6xl mx-auto px-4 py-8 space-y-6">
+              <button onClick={() => { setGotcha(false); setGotchaData(null); }} className="border border-green-600 text-green-400 hover:bg-green-900/50 px-4 py-1.5 rounded text-xs font-mono transition-colors">
+                &larr; Go Back
+              </button>
               <div className="text-center border-b border-green-800 pb-6">
                 <h1 className="text-4xl font-bold text-red-500 tracking-tight mb-2">GT ASSIGNMENT 1</h1>
                 <p className="text-green-300 text-base">Phishing Simulation — Social Engineering Exercise</p>
